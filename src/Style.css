@@ -1,0 +1,191 @@
+/* .carousel-item img{
+  height: 700px !important;
+  margin-left: 200px;
+  margin-bottom: 20px;
+} */
+/* .navbar-brand {
+  margin-left: 100px;
+  padding-top: 12px;
+  margin-bottom: 5px;
+  font-family:'Times New Roman', Times, serif;
+} */
+.nav-link {
+  margin-left: 30px;
+}
+.park p {
+  font-size: 20px;
+  margin-top: 17px;
+  margin-left: -20px;
+}
+.banner img {
+  max-width: 1400px;
+  max-height: 800px;
+  margin-top: -160px;
+}
+.one p {
+  font-size: 80px;
+  font-weight: bolder;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin-top: -470px;
+  margin-bottom: 330px;
+  color: rgb(255, 255, 255);
+  letter-spacing: -7px;
+}
+.one h1 {
+  font-size: 40px;
+  font-weight: 300;
+  font-family: initial;
+  margin-top: -340px;
+  margin-bottom: 300px;
+  color: rgb(255, 255, 255);
+}
+.one h2 {
+  font-size: 35px;
+  font-weight: 300;
+  font-family: initial;
+  margin-top: -290px;
+  margin-bottom: 350px;
+  color: rgb(255, 255, 255);
+}
+.img img {
+  max-width: 70px;
+  max-height: 70px;
+  margin-left: 90px;
+  margin-top: 5px;
+}
+.box .card {
+  margin-left: 230px;
+  width: 200px;
+  height: 430px;
+  margin-bottom: 100px;
+}
+
+#btn-to-top {
+  width: 111px;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background-color: #40b7ad;
+  color: white;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+a.nav-link {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.card-img {
+  width: 400spx;
+  height: 200px;
+}
+
+.resreve img {
+  max-width: 200px;
+  /* margin-left: 80px;
+  margin-bottom: 100px;
+  margin-top: 10px; */
+}
+.car .input-group {
+  margin-left: 240px;
+  margin-bottom: 60px;
+}
+/* .car p {
+  font-size: 28px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-left: 120px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  margin-top: -3px;
+} */
+
+.button button {
+  margin-bottom: 80px;
+  font-size: 18px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+h6 {
+  margin-top: 7px;
+  margin-left: 10px;
+  color: rgb(0, 0, 0);
+  font-size: 21px;
+}
+h5 {
+  font-size: 21px;
+  margin-top: 7px;
+  /* margin-left: 100px; */
+  color: rgb(0, 0, 0);
+}
+h4 {
+  font-size: 21px;
+  margin-top: 7px;
+  margin-left: -50px;
+  color: rgb(1, 1, 1);
+}
+.customer p {
+  font-size: 14px;
+  margin-top: 15px;
+  margin-left: 10px;
+  color: rgb(100, 100, 99);
+}
+.date p {
+  font-size: 14px;
+  margin-top: 15px;
+  margin-left: 100px;
+  color: rgb(100, 100, 99);
+}
+.media p {
+  font-size: 14px;
+  margin-top: 15px;
+  margin-left: -50px;
+  color: rgb(100, 100, 99);
+}
+.park button {
+  margin-left: 300px;
+  margin-top: 30px;
+}
+.foot h1 {
+  font-size: 14px;
+  margin-top: 60px;
+  margin-left: 120px;
+  color: rgb(0, 0, 0);
+}
+.foot p {
+  font-size: 14px;
+  margin-top: 10px;
+  margin-left: 120px;
+  color: rgb(0, 0, 0);
+}
+.foot h2 {
+  font-size: 14px;
+  margin-top: 67px;
+  margin-left: 300px;
+  margin-bottom: -10px;
+  color: rgb(0, 0, 0);
+}
+.face img {
+  max-width: 70px;
+  max-height: 70px;
+  margin-left: 340px;
+  margin-top: -20px;
+}
+.tik img {
+  max-width: 45px;
+  max-height: 45px;
+  margin-left: 395px;
+  margin-top: -86px;
+}
+.lin img {
+  max-width: 33px;
+  max-height: 33px;
+  margin-left: 444px;
+  margin-top: -135px;
+  border-radius: 10px;
+}
